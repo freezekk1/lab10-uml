@@ -1,0 +1,77 @@
+@startuml
+hide circle
+skinparam classAttributeIconSize 0
+class Institute {
+  +name: str
+  +address: str
+}
+class Project {
+  +name: str
+  +start: date
+  +end: date
+  +__post_init__(): None
+}
+class Course {
+  +id: int
+  +name: str
+  +weekly_hours: int
+  +__post_init__(): None
+}
+class Participation {
+  +project: Project
+  +hours: int
+  +__post_init__(): None
+}
+abstract class Employee {
+  +ssn: str
+  +name: str
+  +email: str
+  +{abstract} role(): str
+}
+class AdministrativeEmployee extends Employee {
+  +role(): str
+}
+class ResearchAssociate extends Employee {
+  +field: str
+  +institutes: tuple[Institute, ...]
+  +work: list[Participation]
+  +__post_init__(): None
+  +role(): str
+  +join(project: Project, hours: int): None
+  +project_hours(): int
+}
+class Lecturer extends ResearchAssociate {
+  +courses: list[Course]
+  +role(): str
+  +teach(course: Course): None
+  +weekly_hours(): int
+}
+class Faculty {
+  +name: str
+  +dean: Employee
+  +institutes: tuple[Institute, ...]
+}
+class University {
+  +name: str
+  +faculties: tuple[Faculty, ...]
+  +staff: dict[str, Employee]
+  +projects: dict[str, Project]
+  +courses: dict[int, Course]
+  +__post_init__(): None
+  +headcount(): int
+  +register(person: Employee): None
+  +researcher(ssn: str): ResearchAssociate
+  +assign_project(ssn: str, name: str, hours: int): None
+  +assign_course(ssn: str, cid: int): None
+}
+Participation "0..*" --> "1" Project : project
+ResearchAssociate "0..*" --> "1..*" Institute : institutes
+ResearchAssociate "1" *-- "0..*" Participation : work
+Lecturer "0..*" --> "0..*" Course : courses
+Faculty "0..*" --> "1" Employee : dean
+Faculty "1" *-- "1..*" Institute : institutes
+University "1" *-- "1..*" Faculty : faculties
+University "1" o-- "1..*" Employee : staff
+University "1" o-- "0..*" Project : projects
+University "1" o-- "0..*" Course : courses
+@enduml

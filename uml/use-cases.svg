@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="608" viewBox="0 0 1040 608"><title>Прецеденты</title><rect width="100%" height="100%" fill="#f8fafc"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#45617a" stroke-width="1.25"/></marker></defs>
+<rect x="270" y="24" width="730" height="555" rx="0" fill="white" stroke="#163450" stroke-width="1.6"/>
+<text x="635" y="72" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="600" fill="#163450">Университетская информационная система</text>
+<circle cx="133" cy="270" r="13" fill="white" stroke="#163450" stroke-width="2"/>
+<path d="M133 283v40l-22 26m22 -26l22 26M105 297h56" stroke="#163450" stroke-width="1.8" fill="none"/>
+<text x="133" y="375" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#163450">Сотрудник деканата</text>
+<path d="M165 297L360 145" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<ellipse cx="635" cy="145" rx="275" ry="48" stroke="#00766c" stroke-width="2" fill="#e7f6f3"/>
+<text x="635" y="138" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#00766c">UC-01</text>
+<text x="635" y="163" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#163450">Просмотреть нагрузку сотрудников</text>
+<path d="M165 297L360 264" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<ellipse cx="635" cy="264" rx="275" ry="48" stroke="#00766c" stroke-width="2" fill="#e7f6f3"/>
+<text x="635" y="257" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#00766c">UC-02</text>
+<text x="635" y="282" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#163450">Зарегистрировать научного сотрудника</text>
+<path d="M165 297L360 383" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<ellipse cx="635" cy="383" rx="275" ry="48" stroke="#00766c" stroke-width="2" fill="#e7f6f3"/>
+<text x="635" y="376" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#00766c">UC-03</text>
+<text x="635" y="401" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#163450">Назначить сотрудника на проект</text>
+<path d="M165 297L360 502" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<ellipse cx="635" cy="502" rx="275" ry="48" stroke="#00766c" stroke-width="2" fill="#e7f6f3"/>
+<text x="635" y="495" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#00766c">UC-04</text>
+<text x="635" y="520" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#163450">Закрепить курс за преподавателем</text>
+</svg>

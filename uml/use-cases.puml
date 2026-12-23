@@ -1,0 +1,14 @@
+@startuml
+left to right direction
+actor "Сотрудник деканата" as Officer
+rectangle "Университетская информационная система" {
+  usecase "UC-01\nПросмотреть нагрузку сотрудников" as U1
+  usecase "UC-02\nЗарегистрировать научного сотрудника" as U2
+  usecase "UC-03\nНазначить сотрудника на проект" as U3
+  usecase "UC-04\nЗакрепить курс за преподавателем" as U4
+}
+Officer -- U1
+Officer -- U2
+Officer -- U3
+Officer -- U4
+@enduml

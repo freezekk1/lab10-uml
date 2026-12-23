@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1070" height="920" viewBox="0 0 1070 920"><title>UC-03   /   Назначить сотрудника на проект</title><rect width="100%" height="100%" fill="#f8fafc"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#45617a" stroke-width="1.25"/></marker></defs>
+<text x="35" y="42" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="600" fill="#163450">UC-03   /   Назначить сотрудника на проект</text>
+<circle cx="319" cy="83" r="10" fill="#163450" stroke="#163450" stroke-width="2"/>
+<path d="M319 94V116" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<rect x="80.0" y="116" width="478" height="48" rx="12" fill="#ecf8f6" stroke="#00766c" stroke-width="1.6"/>
+<text x="319" y="146" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">Выбрать сотрудника и проект, указать часы</text>
+<path d="M319 164V203" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<path d="M87 245l232 -42l232 42l-232 42Z" stroke="#45617a" stroke-width="1.8" fill="white"/>
+<text x="319" y="251" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">Найден научный сотрудник?</text>
+<text x="352" y="307" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#00766c">[да]</text>
+<path d="M551 245H660" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="602" y="235" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#163450">[нет]</text>
+<rect x="660.0" y="221" width="332" height="48" rx="12" fill="#fff4ea" stroke="#b66832" stroke-width="1.6"/>
+<text x="826" y="251" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">Сотрудник не найден</text>
+<path d="M992 245H1025V689H838" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<path d="M319 287V318" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<path d="M87 360l232 -42l232 42l-232 42Z" stroke="#45617a" stroke-width="1.8" fill="white"/>
+<text x="319" y="366" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">Проект существует?</text>
+<text x="352" y="422" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#00766c">[да]</text>
+<path d="M551 360H660" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="602" y="350" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#163450">[нет]</text>
+<rect x="660.0" y="336" width="332" height="48" rx="12" fill="#fff4ea" stroke="#b66832" stroke-width="1.6"/>
+<text x="826" y="366" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">Проект не найден</text>
+<path d="M992 360H1025V689H838" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<path d="M319 402V433" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<path d="M87 475l232 -42l232 42l-232 42Z" stroke="#45617a" stroke-width="1.8" fill="white"/>
+<text x="319" y="481" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">Участие уже есть?</text>
+<text x="352" y="537" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#00766c">[нет]</text>
+<path d="M551 475H660" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="602" y="465" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#163450">[да]</text>
+<rect x="660.0" y="451" width="332" height="48" rx="12" fill="#fff4ea" stroke="#b66832" stroke-width="1.6"/>
+<text x="826" y="481" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">Участие уже зарегистрировано</text>
+<path d="M992 475H1025V689H838" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<path d="M319 517V548" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<path d="M87 590l232 -42l232 42l-232 42Z" stroke="#45617a" stroke-width="1.8" fill="white"/>
+<text x="319" y="596" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">Часы больше нуля?</text>
+<text x="352" y="652" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#00766c">[да]</text>
+<path d="M551 590H660" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="602" y="580" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#163450">[нет]</text>
+<rect x="660.0" y="566" width="332" height="48" rx="12" fill="#fff4ea" stroke="#b66832" stroke-width="1.6"/>
+<text x="826" y="596" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">Ошибка в количестве часов</text>
+<path d="M992 590H1025V689H838" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<path d="M826 677l12 12l-12 12l-12 -12Z" stroke="#45617a" stroke-width="1.8" fill="white"/>
+<path d="M826 701V757" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<rect x="643.5" y="757" width="365" height="48" rx="12" fill="#fff4ea" stroke="#b66832" stroke-width="1.6"/>
+<text x="826" y="787" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">Оставить нагрузку без изменений</text>
+<path d="M319 632V665" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<rect x="80.0" y="665" width="478" height="48" rx="12" fill="#ecf8f6" stroke="#00766c" stroke-width="1.6"/>
+<text x="319" y="695" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">Добавить участие с указанными часами</text>
+<path d="M319 713V757" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<rect x="80.0" y="757" width="478" height="48" rx="12" fill="#ecf8f6" stroke="#00766c" stroke-width="1.6"/>
+<text x="319" y="787" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">Показать обновлённую нагрузку</text>
+<path d="M319 805V850" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<circle cx="319" cy="867" r="15" fill="white" stroke="#163450" stroke-width="2"/>
+<circle cx="319" cy="867" r="8" fill="#163450" stroke="#163450" stroke-width="2"/>
+<path d="M826 805V850" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<circle cx="826" cy="867" r="15" fill="white" stroke="#163450" stroke-width="2"/>
+<circle cx="826" cy="867" r="8" fill="#163450" stroke="#163450" stroke-width="2"/>
+</svg>

@@ -1,0 +1,34 @@
+* {box-sizing:border-box}
+body {margin:0;background:#f3f6f9;color:#152f46;font:15px/1.45 "Segoe UI",Arial,sans-serif}
+header {background:#12304a;color:white;border-bottom:4px solid #2bb4a6}
+main,header div {width:min(1120px,94%);margin:auto}
+header div {display:flex;justify-content:space-between;align-items:center;padding:17px 0;font-size:17px}
+header span {font-size:14px;color:#c0d8e6}
+main {padding:24px 0 42px}
+h1 {font-size:32px;letter-spacing:-.7px;margin:0}
+p {color:#465f74;margin:2px 0 18px}
+.metrics,.forms {display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:16px}
+.metrics div,.roster,form,details {border:1px solid #d5e0e8;background:white;border-radius:12px}
+.metrics div {padding:12px 20px;color:#475f72}
+.metrics strong {display:block;font-size:28px;color:#12304a}
+.metrics div:nth-child(3) {background:#daf4ee;border-color:#acdfd4}
+.ok,.error {padding:11px 18px;border-left:4px solid #058876;background:#e1f6ef;color:#075e50;font-weight:600;margin:0 0 16px}
+.error {background:#ffebe7;border-color:#c04328;color:#942a19}
+.roster {overflow:auto;margin-bottom:16px}
+table {border-collapse:collapse;width:100%;text-align:left;min-width:830px}
+th,td {padding:12px 18px;border-bottom:1px solid #e1e9ee}
+th {font-size:13px;font-weight:600;color:#425870;background:#f9fbfc}
+tr:last-child td {border:0}
+small {display:block;color:#546c7f;margin-top:3px}
+.forms {grid-template-columns:1fr 1fr}
+form {padding:18px 22px;display:flex;flex-direction:column;gap:12px}
+h2 {font-size:20px;margin:0}
+label,legend {font-size:13px;color:#425870;font-weight:600}
+input,select,button {border:1px solid #beced9;border-radius:7px;background:white;font:inherit;color:#183851;padding:8px 12px;width:100%;display:block;margin-top:4px;font-size:14px;font-weight:400}
+button {border:none;background:#006f66;color:white;cursor:pointer;font-weight:600;width:auto;align-self:start;margin-top:auto;padding:10px 20px}
+button:hover {background:#005750}
+summary {cursor:pointer;font-weight:600;padding:16px 22px}
+details form,fieldset {border:0;padding-top:0}
+.choice {display:flex;gap:8px;align-items:center}
+input[type=checkbox] {width:auto}
+@media(max-width:780px){.metrics{grid-template-columns:1fr 1fr}.forms{grid-template-columns:1fr}header span{display:none}form{min-width:0}select{max-width:100%}}

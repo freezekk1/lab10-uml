@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1530" height="1230" viewBox="0 0 1530 1230"><title>Диаграмма классов</title><rect width="100%" height="100%" fill="#f8fafc"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#45617a" stroke-width="1.25"/></marker></defs>
+<rect x="95" y="40" width="558" height="314" rx="0" fill="#fff" stroke="#45617a" stroke-width="1.6"/>
+<rect x="95" y="40" width="558" height="42" rx="0" fill="#e1f4ef" stroke="#00766c" stroke-width="1.6"/>
+<text x="374.0" y="67" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#00766c">University</text>
+<text x="107" y="105" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+name: str</text>
+<text x="107" y="127" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+faculties: tuple[Faculty, ...]</text>
+<text x="107" y="149" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+staff: dict[str, Employee]</text>
+<text x="107" y="171" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+projects: dict[str, Project]</text>
+<text x="107" y="193" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+courses: dict[int, Course]</text>
+<path d="M95 202h558" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<text x="107" y="224" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+__post_init__(): None</text>
+<text x="107" y="246" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+headcount(): int</text>
+<text x="107" y="268" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+register(person: Employee): None</text>
+<text x="107" y="290" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+researcher(ssn: str): ResearchAssociate</text>
+<text x="107" y="312" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+assign_project(ssn: str, name: str, hours: int): None</text>
+<text x="107" y="334" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+assign_course(ssn: str, cid: int): None</text>
+<rect x="962" y="40" width="420" height="138" rx="0" fill="#fff" stroke="#45617a" stroke-width="1.6"/>
+<rect x="962" y="40" width="420" height="42" rx="0" fill="#e1f4ef" stroke="#00766c" stroke-width="1.6"/>
+<text x="1172.0" y="67" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#00766c">Faculty</text>
+<text x="974" y="105" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+name: str</text>
+<text x="974" y="127" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+dean: Employee</text>
+<text x="974" y="149" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+institutes: tuple[Institute, ...]</text>
+<rect x="724" y="379" width="316" height="160" rx="0" fill="#fff" stroke="#45617a" stroke-width="1.6"/>
+<rect x="724" y="379" width="316" height="42" rx="0" fill="#e1f4ef" stroke="#00766c" stroke-width="1.6"/>
+<text x="882.0" y="406" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#00766c">«abstract»  Employee</text>
+<text x="736" y="444" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+ssn: str</text>
+<text x="736" y="466" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+name: str</text>
+<text x="736" y="488" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+email: str</text>
+<path d="M724 497h316" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<text x="736" y="519" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+{abstract} role(): str</text>
+<rect x="1190" y="374" width="300" height="116" rx="0" fill="#fff" stroke="#45617a" stroke-width="1.6"/>
+<rect x="1190" y="374" width="300" height="42" rx="0" fill="#e1f4ef" stroke="#00766c" stroke-width="1.6"/>
+<text x="1340.0" y="401" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#00766c">Institute</text>
+<text x="1202" y="439" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+name: str</text>
+<text x="1202" y="461" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+address: str</text>
+<rect x="95" y="435" width="340" height="160" rx="0" fill="#fff" stroke="#45617a" stroke-width="1.6"/>
+<rect x="95" y="435" width="340" height="42" rx="0" fill="#e1f4ef" stroke="#00766c" stroke-width="1.6"/>
+<text x="265.0" y="462" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#00766c">Project</text>
+<text x="107" y="500" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+name: str</text>
+<text x="107" y="522" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+start: date</text>
+<text x="107" y="544" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+end: date</text>
+<path d="M95 553h340" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<text x="107" y="575" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+__post_init__(): None</text>
+<rect x="95" y="715" width="340" height="138" rx="0" fill="#fff" stroke="#45617a" stroke-width="1.6"/>
+<rect x="95" y="715" width="340" height="42" rx="0" fill="#e1f4ef" stroke="#00766c" stroke-width="1.6"/>
+<text x="265.0" y="742" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#00766c">Participation</text>
+<text x="107" y="780" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+project: Project</text>
+<text x="107" y="802" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+hours: int</text>
+<path d="M95 811h340" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<text x="107" y="833" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+__post_init__(): None</text>
+<rect x="95" y="1010" width="340" height="160" rx="0" fill="#fff" stroke="#45617a" stroke-width="1.6"/>
+<rect x="95" y="1010" width="340" height="42" rx="0" fill="#e1f4ef" stroke="#00766c" stroke-width="1.6"/>
+<text x="265.0" y="1037" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#00766c">Course</text>
+<text x="107" y="1075" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+id: int</text>
+<text x="107" y="1097" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+name: str</text>
+<text x="107" y="1119" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+weekly_hours: int</text>
+<path d="M95 1128h340" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<text x="107" y="1150" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+__post_init__(): None</text>
+<rect x="553" y="668" width="485" height="226" rx="0" fill="#fff" stroke="#45617a" stroke-width="1.6"/>
+<rect x="553" y="668" width="485" height="42" rx="0" fill="#e1f4ef" stroke="#00766c" stroke-width="1.6"/>
+<text x="795.5" y="695" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#00766c">ResearchAssociate</text>
+<text x="565" y="733" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+field: str</text>
+<text x="565" y="755" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+institutes: tuple[Institute, ...]</text>
+<text x="565" y="777" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+work: list[Participation]</text>
+<path d="M553 786h485" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<text x="565" y="808" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+__post_init__(): None</text>
+<text x="565" y="830" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+role(): str</text>
+<text x="565" y="852" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+join(project: Project, hours: int): None</text>
+<text x="565" y="874" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+project_hours(): int</text>
+<rect x="1110" y="668" width="380" height="94" rx="0" fill="#fff" stroke="#45617a" stroke-width="1.6"/>
+<rect x="1110" y="668" width="380" height="42" rx="0" fill="#e1f4ef" stroke="#00766c" stroke-width="1.6"/>
+<text x="1300.0" y="695" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#00766c">AdministrativeEmployee</text>
+<path d="M1110 720h380" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<text x="1122" y="742" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+role(): str</text>
+<rect x="553" y="1010" width="485" height="160" rx="0" fill="#fff" stroke="#45617a" stroke-width="1.6"/>
+<rect x="553" y="1010" width="485" height="42" rx="0" fill="#e1f4ef" stroke="#00766c" stroke-width="1.6"/>
+<text x="795.5" y="1037" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#00766c">Lecturer</text>
+<text x="565" y="1075" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+courses: list[Course]</text>
+<path d="M553 1084h485" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<text x="565" y="1106" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+role(): str</text>
+<text x="565" y="1128" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+teach(course: Course): None</text>
+<text x="565" y="1150" text-anchor="start" font-family="Consolas,monospace" font-size="15" font-weight="400" fill="#163450">+weekly_hours(): int</text>
+<path d="M653 120l12 -8l12 8l-12 8Z" stroke="#45617a" stroke-width="1.8" fill="#45617a"/>
+<path d="M677 120H962" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<text x="690" y="109" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">1</text>
+<text x="932" y="109" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">1..*</text>
+<path d="M1320 178l-8 12l8 12l8 -12Z" stroke="#45617a" stroke-width="1.8" fill="#45617a"/>
+<path d="M1320 202V374" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<text x="1336" y="222" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">1</text>
+<text x="1346" y="360" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">1..*</text>
+<path d="M1010 178V379" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="1038" y="203" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">0..*</text>
+<text x="1024" y="365" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">1</text>
+<path d="M653 260l12 -8l12 8l-12 8Z" stroke="#45617a" stroke-width="1.8" fill="white"/>
+<path d="M677 260H819V379" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<text x="693" y="249" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">1</text>
+<text x="844" y="365" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">1..*</text>
+<path d="M240 354l-8 12l8 12l8 -12Z" stroke="#45617a" stroke-width="1.8" fill="white"/>
+<path d="M240 378V435" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<text x="259" y="392" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">1</text>
+<text x="267" y="424" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">0..*</text>
+<path d="M95 240l-12 -8l-12 8l12 8Z" stroke="#45617a" stroke-width="1.8" fill="white"/>
+<path d="M71 240H36V1100H95" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<text x="56" y="228" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">1</text>
+<text x="64" y="1088" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">0..*</text>
+<path d="M887 539l-12 20h24Z" stroke="#45617a" stroke-width="1.8" fill="white"/>
+<path d="M887 559V594M719 668V594H1295V668" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<path d="M980 668V630H1410V490" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="1009" y="656" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">0..*</text>
+<text x="1439" y="516" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">1..*</text>
+<path d="M553 789l-12 -8l-12 8l12 8Z" stroke="#45617a" stroke-width="1.8" fill="#45617a"/>
+<path d="M529 789H435" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<text x="516" y="776" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">1</text>
+<text x="462" y="776" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">0..*</text>
+<path d="M257 715V595" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="285" y="703" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">0..*</text>
+<text x="275" y="619" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">1</text>
+<path d="M790 894l-12 20h24Z" stroke="#45617a" stroke-width="1.8" fill="white"/>
+<path d="M790 914V1010" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<path d="M553 1089H435" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="525" y="1077" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">0..*</text>
+<text x="462" y="1077" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">0..*</text>
+<text x="1120" y="973" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#163450">Условные обозначения</text>
+<path d="M1120 1012l12 -8l12 8l-12 8Z" stroke="#45617a" stroke-width="1.8" fill="#45617a"/>
+<path d="M1144 1012H1194" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<text x="1214" y="1018" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#163450">Композиция</text>
+<path d="M1120 1056l12 -8l12 8l-12 8Z" stroke="#45617a" stroke-width="1.8" fill="white"/>
+<path d="M1144 1056H1194" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<text x="1214" y="1062" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#163450">Агрегация</text>
+<path d="M1120 1100l20 -10v20Z" stroke="#45617a" stroke-width="1.8" fill="white"/>
+<path d="M1140 1100H1194" stroke="#45617a" stroke-width="1.8" fill="none"/>
+<text x="1214" y="1106" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#163450">Обобщение</text>
+<path d="M1120 1144H1194" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="1214" y="1150" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#163450">Ассоциация</text>
+</svg>

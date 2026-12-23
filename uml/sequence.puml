@@ -1,0 +1,25 @@
+@startuml
+title UC-03 · Назначить сотрудника на проект · успешный сценарий
+hide footbox
+actor "Сотрудник деканата" as Officer
+participant "u : University" as U
+participant "person : ResearchAssociate" as R
+Officer -> U : assign_project(ssn, name, hours)
+activate U
+U -> U : researcher(ssn)
+activate U
+U --> U : person
+deactivate U
+U -> R : join(project, hours)
+activate R
+create participant "entry : Participation" as E
+R -> E : <<create>> Participation(project, hours)
+activate E
+E -> E : __post_init__()
+E --> R : entry
+deactivate E
+R --> U : участие зарегистрировано
+deactivate R
+U --> Officer : подтверждение
+deactivate U
+@enduml

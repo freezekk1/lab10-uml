@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="640" viewBox="0 0 1380 640"><title>UC-03   /   Назначить сотрудника на проект</title><rect width="100%" height="100%" fill="#f8fafc"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#45617a" stroke-width="1.25"/></marker></defs>
+<text x="38" y="42" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="600" fill="#163450">UC-03   /   Назначить сотрудника на проект</text>
+<circle cx="128" cy="93" r="13" fill="white" stroke="#163450" stroke-width="2"/>
+<path d="M128 106v40l-22 26m22 -26l22 26M100 120h56" stroke="#163450" stroke-width="1.8" fill="none"/>
+<text x="128" y="198" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#163450">Сотрудник деканата</text>
+<rect x="370" y="103" width="190" height="52" rx="6" fill="#e4f5f2" stroke="#00766c" stroke-width="1.6"/>
+<text x="465" y="135" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">u : University</text>
+<rect x="651" y="103" width="286" height="52" rx="6" fill="#e4f5f2" stroke="#00766c" stroke-width="1.6"/>
+<text x="794" y="135" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">person : ResearchAssociate</text>
+<rect x="1126" y="334" width="228" height="52" rx="6" fill="#e4f5f2" stroke="#00766c" stroke-width="1.6"/>
+<text x="1240" y="366" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#163450">entry : Participation</text>
+<path d="M128 205V607" stroke="#45617a" stroke-width="1.8" fill="none" stroke-dasharray="7 6"/>
+<path d="M465 155V607" stroke="#45617a" stroke-width="1.8" fill="none" stroke-dasharray="7 6"/>
+<path d="M794 155V607" stroke="#45617a" stroke-width="1.8" fill="none" stroke-dasharray="7 6"/>
+<path d="M1240 386V607" stroke="#45617a" stroke-width="1.8" fill="none" stroke-dasharray="7 6"/>
+<rect x="459" y="227" width="12" height="348" rx="0" fill="#c7e9e3" stroke="#00766c" stroke-width="1.6"/>
+<rect x="788" y="323" width="12" height="193" rx="0" fill="#c7e9e3" stroke="#00766c" stroke-width="1.6"/>
+<rect x="1234" y="386" width="12" height="78" rx="0" fill="#c7e9e3" stroke="#00766c" stroke-width="1.6"/>
+<rect x="470" y="256" width="12" height="33" rx="0" fill="#c7e9e3" stroke="#00766c" stroke-width="1.6"/>
+<path d="M128 227H459" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="293.5" y="217" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#163450">assign_project(ssn, name, hours)</text>
+<path d="M471 242h52v15h-41" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="536" y="251" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#163450">researcher(ssn)</text>
+<path d="M482 274h41v15h-52" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)" stroke-dasharray="7 6"/>
+<text x="535" y="288" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#163450">person</text>
+<path d="M471 323H788" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="629.5" y="313" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#163450">join(project, hours)</text>
+<path d="M800 360H1126" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="963.0" y="350" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#163450">«create» Participation(project, hours)</text>
+<path d="M1246 409h55v25h-55" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="1207" y="426" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#163450">__post_init__()</text>
+<path d="M1234 464H800" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)" stroke-dasharray="7 6"/>
+<text x="1017.0" y="454" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#45617a">entry</text>
+<path d="M788 516H471" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)" stroke-dasharray="7 6"/>
+<text x="629.5" y="506" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#45617a">участие зарегистрировано</text>
+<path d="M459 575H128" stroke="#45617a" stroke-width="1.8" fill="none" marker-end="url(#arrow)" stroke-dasharray="7 6"/>
+<text x="293.5" y="565" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#45617a">подтверждение</text>
+</svg>
