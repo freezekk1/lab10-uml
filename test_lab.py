@@ -3,9 +3,10 @@ import io
 import re
 import unittest
 from datetime import date
-from urllib.parse import urlencode
+from contextlib import redirect_stdout
+from unittest.mock import patch
 
-import app
+import main
 import domain
 import roundtrip
 from domain import (
@@ -16,27 +17,27 @@ from domain import (
 
 class UniversityTests(unittest.TestCase):
     def setUp(self):
-        self.u = app.demo()
-        self.anna = self.u.researcher("S01")
+        self.u = main.demo()
+        self.lecturer = self.u.researcher("S01")
         self.name = "Цифровой кампус"
 
     def test_staff_and_teaching_hours(self):
-        self.assertEqual(self.u.headcount(), 4)
-        self.assertEqual(self.anna.weekly_hours(), 4)
-        self.assertEqual(len(self.anna.institutes), 2)
+        self.assertEqual(self.u.headcount(), 5)
+        self.assertEqual(self.lecturer.weekly_hours(), 4)
+        self.assertEqual(len(self.u.researcher("S02").institutes), 2)
         self.assertIsInstance(self.u.faculties[0].dean, AdministrativeEmployee)
         with self.assertRaises(TypeError):
             Employee("D", "Имя", "a@example.org")
 
     def test_register_lecturer(self):
-        data = dict(ssn=["S04"], name=["Ирина"], email=["i@example.org"],
-                    field=["Графы"], dep=["0", "1"], lecturer=["on"])
-        app.submit(self.u, "/register", data)
-        self.assertEqual(self.u.headcount(), 5)
-        self.assertIsInstance(self.u.staff["S04"], Lecturer)
-        self.assertEqual(len(self.u.staff["S04"].institutes), 2)
-        with self.assertRaises(ValueError):
-            app.submit(self.u, "/register", data)
+        data = ["S05", "Ирина", "i@example.org", "Базы", "1 2", "да"]
+        with patch("builtins.input", side_effect=data * 2), redirect_stdout(io.StringIO()):
+            main.register(self.u)
+            with self.assertRaises(ValueError):
+                main.register(self.u)
+        self.assertEqual(self.u.headcount(), 6)
+        self.assertIsInstance(self.u.staff["S05"], Lecturer)
+        self.assertEqual(len(self.u.staff["S05"].institutes), 2)
 
     def test_requires_existing_department(self):
         with self.assertRaises(ValueError):
@@ -44,35 +45,35 @@ class UniversityTests(unittest.TestCase):
         outsider = Institute("Другая", "1")
         with self.assertRaises(ValueError):
             self.u.register(ResearchAssociate("X", "A", "a@b", "ИИ", (outsider,), []))
-        self.assertEqual(self.u.headcount(), 4)
+        self.assertEqual(self.u.headcount(), 5)
 
     def test_dean_must_be_on_staff(self):
         other = AdministrativeEmployee("D02", "Елена", "e@example.org")
-        faculty = Faculty("Физика", other, self.anna.institutes)
+        faculty = Faculty("Физика", other, self.lecturer.institutes)
         with self.assertRaises(ValueError):
             University("Вуз", (faculty,), self.u.staff, {}, {})
 
     def test_project_entry_and_duplicate(self):
         self.u.assign_project("S01", self.name, 36)
-        self.assertIs(self.anna.work[0].project, self.u.projects[self.name])
+        self.assertIs(self.lecturer.work[0].project, self.u.projects[self.name])
         with self.assertRaises(ValueError):
             self.u.assign_project("S01", self.name, 10)
-        self.assertEqual(self.anna.project_hours(), 36)
-        self.assertEqual(self.anna.weekly_hours(), 4)
+        self.assertEqual(self.lecturer.project_hours(), 36)
+        self.assertEqual(self.lecturer.weekly_hours(), 4)
 
     def test_invalid_assignments_are_atomic(self):
         for args in [("S01", self.name, 0), ("S01", self.name, -1),
                      ("S01", "?", 12), ("D01", self.name, 5), ("?", self.name, 3)]:
             with self.subTest(args=args), self.assertRaises(ValueError):
                 self.u.assign_project(*args)
-        self.assertEqual(self.anna.work, [])
+        self.assertEqual(self.lecturer.work, [])
 
     def test_teaching_constraints(self):
         self.u.assign_course("S01", 102)
         for args in [("S01", 102), ("S01", 500), ("S02", 101), ("D01", 101)]:
             with self.subTest(args=args), self.assertRaises(ValueError):
                 self.u.assign_course(*args)
-        self.assertEqual(self.anna.weekly_hours(), 6)
+        self.assertEqual(self.lecturer.weekly_hours(), 6)
 
     def test_dates_and_duration(self):
         with self.assertRaises(ValueError):
@@ -80,17 +81,34 @@ class UniversityTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             Course(200, "Теория графов", 0)
 
-    def test_web_form_and_dashboard(self):
-        handle = app.application(self.u)
-        body = urlencode(dict(ssn="S01", project=self.name, hours=36)).encode()
-        response = []
-        handle({"REQUEST_METHOD": "POST", "PATH_INFO": "/project",
-                "wsgi.input": io.BytesIO(body), "CONTENT_LENGTH": str(len(body))},
-               lambda status, headers: response.append(status))
-        self.assertEqual(response, ["303 See Other"])
-        html = handle({"REQUEST_METHOD": "GET", "PATH_INFO": "/"}, lambda *_: None)[0].decode()
-        self.assertIn("добавлено 36 ч", html)
-        self.assertIn("<strong>84</strong>", html)
+    def session(self, *answers):
+        out = io.StringIO()
+        with patch("builtins.input", side_effect=[*answers, "0"]), redirect_stdout(out):
+            main.main()
+        return out.getvalue()
+
+    def test_project_menu(self):
+        out = self.session("3", "1", "1", "36", "3", "1", "1", "36", "1")
+        self.assertIn("добавлено 36 ч", out)
+        self.assertIn("уже участвует", out)
+        self.assertIn("84 ч", out)
+        self.assertNotIn("120 ч", out)
+
+    def test_course_menu(self):
+        out = self.session("4", "1", "2", "1")
+        self.assertIn("8 ч/нед.", out)
+        self.assertIn("Соломатин", out)
+
+    def test_registration_menu(self):
+        out = self.session("2", "S05", "Новый сотрудник", "x@example.org",
+                           "Графы", "1 2", "нет", "1")
+        self.assertIn("Новый сотрудник   |   Научный сотрудник   |   ПиИТ, ИС", out)
+
+    def test_invalid_input(self):
+        out = self.session("8", "3", "0", "3", "1", "1", "abc", "1")
+        self.assertIn("Такого номера нет", out)
+        self.assertIn("Введите целое число", out)
+        self.assertIn("48 ч", out)
 
     def test_model_round_trip(self):
         roundtrip.main("check")
